@@ -1,3 +1,4 @@
+# Bootloader and Firmware
 **For normal users, the boards are provided already programmed with their bootloader and their firmware.**
 
 This part only concerns people who have built their board Hmi4DinBox themselves 
