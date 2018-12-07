@@ -49,7 +49,7 @@ In this case, the top green LED (D8) will flash quickly, indicating that the boa
 
 You have 15 seconds to start transmitting the new firmware, for example with AVRDUDE on Linux:
 
-    $ avrdude -p m32u4 -c arduino -P /dev/ttyACM0 -U flash:w:
+    $ avrdude -p m32u4 -c arduino -P /dev/ttyACM0 -U flash:w:hmi4dinbox-firmware.hex
 
 On Windows, `/dev/ttyACM0` should be replaced by the` COM` port corresponding to the Hmi4DinBox board.
 
