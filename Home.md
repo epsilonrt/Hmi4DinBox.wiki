@@ -51,5 +51,5 @@ You have 15 seconds to start transmitting the new firmware, for example with AVR
 
     $ avrdude -p m32u4 -c avr109 -D -P /dev/ttyACM0 -U flash:w:hmi4dinbox-firmware.hex
 
-On Windows, `/dev/ttyACM0` should be replaced by the` COM` port corresponding to the Hmi4DinBox board.
+On Windows, `/dev/ttyACM0` should be replaced by the `COM` port corresponding to the Hmi4DinBox board.
 
